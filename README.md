@@ -16,7 +16,6 @@ Hard Guard Security is a free and open-source WordPress security and diagnostic 
 
 All included features are available without payment, a license key, a subscription, a trial period or usage quotas. The plugin does not send telemetry, usage statistics, settings, scan results or website files to its author.
 
-> **Release status:** 1.18.14.64 is a development/test build. This README describes that build, not necessarily the version currently published on WordPress.org or GitHub Releases. Test on a staging site before production use.
 
 ## Main features
 
