@@ -4,7 +4,6 @@
 
 Free and open-source WordPress security plugin
 
-**Documented development build:** `1.18.14.64` · **Behavioural Heuristics Engine:** `4.4.2`
 
 [GitHub Releases](https://github.com/endriu7777/WP-Hard-Guard/releases) · [WordPress.org](https://wordpress.org/plugins/hard-guard-security/) · [Project website](https://wp-hard-guard.ma7.eu/)
 
